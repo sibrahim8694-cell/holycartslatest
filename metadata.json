@@ -1,0 +1,5 @@
+{
+  "name": "Holy Mosque Carts Management System",
+  "description": "A comprehensive React-based management system for tracking manual carts in the Holy Mosque of Makkah, featuring dashboard analytics, warehouse tracking, maintenance scheduling, and simulated MEGA cloud backup integration.",
+  "requestFramePermissions": []
+}
